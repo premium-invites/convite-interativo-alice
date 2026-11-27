@@ -26,8 +26,8 @@ window.CONFIG = {
   },
   mapa: "", // URL completa do Google Maps
   contatoStudio: {
-    numero: "", // WhatsApp do estúdio para o pop-up Info
-    mensagem: "Olá! Quero conhecer os convites da Premium Invites."
+    numero: "+55588988692212", // WhatsApp do estúdio para o pop-up Info
+    mensagem: "Olá! Vim pelo convite da Alice e gostria de conhecer os convites da Premium Invites."
   },
   album: {
     ativo: false, // true APENAS quando o álbum tiver sido contratado
