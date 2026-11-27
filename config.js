@@ -30,7 +30,7 @@ window.CONFIG = {
     mensagem: "Olá! Quero conhecer os convites da Premium Invites."
   },
   album: {
-    ativo: true, // true APENAS quando o álbum tiver sido contratado
+    ativo: false, // true APENAS quando o álbum tiver sido contratado
     link: "album/" // caminho relativo: funciona em qualquer repositório GitHub Pages
   },
 
