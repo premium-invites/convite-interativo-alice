@@ -12,12 +12,12 @@ window.ALBUM_CONFIG = {
   bucketOriginais: "originais-eventos", // fotos originais PRIVADAS
 
   // EDITE O IDENTIFICADOR (igual ao da política SQL e exclusivo por cliente)
-  eventoId: "cliente-exemplo-2027",
+  eventoId: "Alice-15-anos",
 
   // EDITE TEXTOS DESTE ÁLBUM
   evento: {
     titulo: "Álbum Online",
-    subtitulo: "Nome da Cliente • XV",
+    subtitulo: "15 anos de Alice",
     chamada: "Compartilhe seus momentos!"
   },
 
@@ -43,5 +43,5 @@ window.ALBUM_CONFIG = {
 
   // IMPORTANTE: este modelo é apenas para TESTES enquanto uploads forem anônimos.
   // Não basta desligar o aviso para torná-lo seguro para fotos reais.
-  modoTeste: true
+  modoTeste: false
 };
