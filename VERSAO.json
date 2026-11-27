@@ -1,0 +1,12 @@
+{
+  "produto": "Premium Invites Studio",
+  "versao": "1.0.0",
+  "modelos": [
+    "Convite Interativo",
+    "Album Digital V6"
+  ],
+  "status_album": "TESTE — upload anonimo, galeria publica",
+  "convite_html_editavel": false,
+  "album_html_editavel": false,
+  "observacao": "Substituir apenas config.js e artes; HTML mantido. Precisa configurar politicas de teste para novo album."
+}
