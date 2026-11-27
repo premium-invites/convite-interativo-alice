@@ -1,5 +1,5 @@
 /* ===========================================================================
-   PREMIUM INVITES STUDIO — CONFIG.JS MESTRE v1.0
+   PREMIUM INVITES STUDIO — CONFIG.JS MESTRE v1.1 — EDITOR COM VISIBILIDADE
    PARA NOVO CLIENTE: edite SOMENTE este config.js e substitua as artes.
    NÃO precisa editar o index.html e NÃO coloque nome do repositório aqui.
 
@@ -8,7 +8,9 @@
    2) Ativar/desativar telas em funcionalidades.
    3) Trocar os arquivos da pasta assets/ (mesmos nomes).
    4) Se os botões já estiverem desenhados na arte, use estilo "invisivel".
-   5) Para ajustar as posições, abra o site com ?editor=1.
+   5) Para ajustar POSIÇÕES e APARÊNCIA, abra o site com ?editor=1.
+   6) No editor, use "Somente área de clique" para botões já desenhados na arte.
+   7) Copie os dois blocos (hotspots e aparenciaBotoes) gerados pelo editor.
    =========================================================================== */
 window.CONFIG = {
   // 1. IDENTIDADE DO EVENTO
@@ -71,13 +73,13 @@ window.CONFIG = {
   principal: {
     // "invisivel" = áreas clicáveis sobre botões desenhados na própria arte.
     // "glass" = mostra botões Liquid Glass gerados pelo index.html.
-    estiloBotoes: "glass",
+    estiloBotoes: "invisivel", // padrão do MASTER: botões já desenhados na arte
     // "automatico" organiza 3, 4 ou 5 botões; "manual" usa posições abaixo.
-    layout: "automatico",
+    layout: "manual", // obrigatório para posições arrastadas no ?editor=1
     mostrarRotulos: true,
     tamanhoGlass: 23, // % de largura; sempre quadrado visual
     topoGlass: 61,    // % de altura onde começa o grupo de botões
-    infoEstilo: "glass" // "glass" ou "invisivel"; o botão i SEMPRE aparece
+    infoEstilo: "invisivel" // botão i continua CLICÁVEL, mas só a arte é visível
   },
 
   // 6. CONTAGEM REGRESSIVA
@@ -125,11 +127,34 @@ window.CONFIG = {
   // 10. COMO APARECEM BOTÕES DENTRO DAS ARTES (Voltar/Pix/Contato)
   // Se a arte já tiver "Voltar" desenhado, deixe falso.
   botoesNasArtes: {
-    mostrarVoltar: true,
-    mostrarPix: true,
-    mostrarContatoInfo: false
+    mostrarVoltar: false,
+    mostrarPix: false,
+    mostrarContatoInfo: false,
+    mostrarFecharInfo: false
   },
 
+  // 11. VISUAL INDIVIDUAL DE CADA BOTÃO (NÃO DESATIVA O CLIQUE)
+  // "invisivel" = área clicável transparente sobre o botão pintado na arte.
+  // "glass" = o navegador desenha o botão com efeito Liquid Glass.
+  // "utilitario" = botão simples visível (bom para "Voltar" e "Copiar Pix").
+  // Você pode alterar cada valor AQUI ou pelo editor ?editor=1.
+  aparenciaBotoes: {
+    confirm: "invisivel",
+    map: "invisivel",
+    gift: "invisivel",
+    dress: "invisivel",
+    manual: "invisivel",
+    album: "invisivel",
+    info: "invisivel",      // Sempre clicável
+    pix: "invisivel",
+    voltarManual: "invisivel",
+    voltarDress: "invisivel",
+    voltarPresentes: "invisivel",
+    contatoInfo: "invisivel",
+    fecharInfo: "invisivel"
+  },
+
+  // 12. TEXTOS
   textos: {
     abrir: "Toque para abrir",
     confirmar: "Confirmar presença",
