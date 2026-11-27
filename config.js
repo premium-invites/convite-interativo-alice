@@ -59,7 +59,7 @@ window.CONFIG = {
     info: "assets/info.webp",
     musica: "assets/musica.mp3",
     video: "assets/video.mp4",
-    previewWhatsApp: "assets/preview-whatsapp.jpeg" // arquivo para compartilhar como imagem
+    previewWhatsApp: "assets/preview-whatsapp.jpg" // arquivo para compartilhar como imagem
   },
 
   // 5. APARÊNCIA — APENAS CORES E EFEITOS, ARTES SÃO LIVRES
